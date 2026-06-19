@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PoSoft — Контакты</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html"><span class="company-name">PoSoft</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                <li class="nav-item"><a class="nav-link" href="projects.html">Проекты</a></li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Услуги</a></li>
+                <li class="nav-item"><a class="nav-link active fw-bold text-primary" href="contacts.html">Контакты</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main>
+
+<section class="contact-header">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1 class="display-5 fw-bold mb-3">Свяжитесь с нами</h1>
+                <p class="lead mb-0">Мы всегда на связи и готовы обсудить ваш проект</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-3 bg-light">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Контакты</li>
+            </ol>
+        </nav>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div id="form-success" class="alert alert-success d-none">Спасибо! Ваше сообщение отправлено. Мы свяжемся с вами в ближайшее время.</div>
+        <div class="row g-4">
+            <div class="col-lg-5">
+                <h2 class="h3 fw-bold mb-4">Наши контакты</h2>
+                <div class="contact-info-item">
+                    <div class="contact-info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                    <div><h3 class="h6 fw-bold mb-1">Офис</h3><p class="text-muted mb-0">г. Ярославль, ул. Чайковского 40А, офис 101</p></div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-info-icon"><i class="bi bi-telephone-fill"></i></div>
+                    <div><h3 class="h6 fw-bold mb-1">Телефон</h3><p class="text-muted mb-0">+7 (495) 123-45-67</p><p class="text-muted">+7 (800) 987-65-43 (бесплатно по России)</p></div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-info-icon"><i class="bi bi-envelope-fill"></i></div>
+                    <div><h3 class="h6 fw-bold mb-1">Email</h3><p class="text-muted mb-0">info@posoft.ru</p></div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-info-icon"><i class="bi bi-clock-fill"></i></div>
+                    <div><h3 class="h6 fw-bold mb-1">Режим работы</h3><p class="text-muted mb-0">Пн-Пт: 9:00 - 20:00</p><p class="text-muted">Сб-Вс: по договорённости</p></div>
+                </div>
+                <div class="mt-4">
+                    <h3 class="h6 fw-bold mb-3">Мы в соцсетях</h3>
+                    <div>
+                        <a href="https://t.me/xghostyyy" target="_blank" rel="noopener" class="social-icon"><i class="bi bi-telegram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-github"></i></a>
+                    </div>
+                </div>
+                <div class="mt-4 p-4 bg-light rounded-3">
+                    <h3 class="h6 fw-bold mb-3">Реквизиты компании</h3>
+                    <p class="small text-muted mb-1">ООО "ПоСофт"</p>
+                    <p class="small text-muted mb-1">ИНН 1234567890</p>
+                    <p class="small text-muted mb-1">КПП 123456001</p>
+                    <p class="small text-muted mb-0">ОГРН 1234567890123</p>
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="card contact-card p-4">
+                    <h2 class="h4 fw-bold mb-4">Напишите нам</h2>
+                    <form id="contact-form">
+                        <div class="row g-3">
+                            <div class="col-md-6"><label class="form-label fw-medium">Ваше имя *</label><input type="text" name="name" class="form-control" required></div>
+                            <div class="col-md-6"><label class="form-label fw-medium">Компания</label><input type="text" name="company" class="form-control"></div>
+                            <div class="col-md-6"><label class="form-label fw-medium">Email *</label><input type="email" name="email" class="form-control" required></div>
+                            <div class="col-md-6"><label class="form-label fw-medium">Телефон</label><input type="tel" name="phone" class="form-control"></div>
+                            <div class="col-12">
+                                <label class="form-label fw-medium">Тема обращения *</label>
+                                <select name="subject" class="form-select" required>
+                                    <option disabled selected>Выберите тему</option>
+                                    <option>Заказать разработку ПО</option>
+                                    <option>Консультация</option>
+                                    <option>Сотрудничество</option>
+                                    <option>Вакансии</option>
+                                    <option>Другое</option>
+                                </select>
+                            </div>
+                            <div class="col-12"><label class="form-label fw-medium">Сообщение *</label><textarea name="message" class="form-control" rows="5" required></textarea></div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="agree" required>
+                                    <label class="form-check-label small" for="agree">Я согласен на обработку персональных данных и принимаю <a href="#" class="text-primary">политику конфиденциальности</a></label>
+                                </div>
+                            </div>
+                            <div class="col-12 mt-4"><button type="submit" class="btn btn-primary btn-submit w-100"><i class="bi bi-send me-2"></i>Отправить сообщение</button></div>
+                            <div class="col-12"><p class="small text-muted mt-2 mb-0">* — поля, обязательные для заполнения</p></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="pb-5">
+    <div class="container">
+        <h2 class="h4 fw-bold mb-4">Как нас найти</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2136.300437669817!2d39.87212370158824!3d57.626378!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46b29160731e2cd5%3A0x63d02f30056cb3fb!2z0YPQuy4g0KfQsNC50LrQvtCy0YHQutC-0LPQviwg0K_RgNC-0YHQu9Cw0LLQu9GMLCDQr9GA0L7RgdC70LDQstGB0LrQsNGPINC-0LHQuy4sIDE1MDAwMA!5e0!3m2!1sru!2sru!4v1772627605763!5m2!1sru!2sru" width="100%" height="350" style="border:0; border-radius:10px;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+</section>
+
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="h3 fw-bold text-center mb-5">Часто задаваемые вопросы</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">Как быстро вы отвечаете на заявки?</button></h3>
+                        <div id="faq1" class="accordion-collapse collapse show"><div class="accordion-body">Мы стараемся отвечать на все заявки в течение 2-3 часов в рабочее время. Срочные вопросы можно решать по телефону.</div></div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Работаете ли вы с НДС?</button></h3>
+                        <div id="faq2" class="accordion-collapse collapse"><div class="accordion-body">Да, мы работаем с НДС и без НДС (на УСН). Все условия обсуждаются индивидуально.</div></div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">Можно ли заказать бесплатную консультацию?</button></h3>
+                        <div id="faq3" class="accordion-collapse collapse"><div class="accordion-body">Да, первая консультация — бесплатна. Мы обсудим ваш проект и предложим оптимальные решения.</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="bg-dark text-white py-4">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="mb-0">© 2026 PoSoft. Все права защищены. &nbsp;·&nbsp; <a href="https://t.me/xghostyyy" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.6);text-decoration:underline;">Created by xghostyyy</a></p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <a href="#" class="text-white-50 text-decoration-none me-3">Политика конфиденциальности</a>
+                <a href="#" class="text-white-50 text-decoration-none">Пользовательское соглашение</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    document.getElementById('form-success').classList.remove('d-none');
+    this.reset();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>
+</body>
+</html>
